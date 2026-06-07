@@ -7,32 +7,47 @@
     <title>reserve</title>
 </head>
 <body>
-    <h1>Reserve a Table</h1>
+    <nav class="navbar bg-light position-fixed top-0 w-100">
+            <div >
+          
+            <img src="images/lg1.png" class="logo" width="70" height="70">
+        <span class="brand-name fs-2 fw-bold">DELI RESTAURANT</span>
+            </div>  
+            </nav>
+     <section class="hero text-center mt-5 pt-5 ">      
+    <h1 class="mb-1 text-center">Reserve a Table</h1>
     <div class="reservation-info ">
-        <p>To reserve a table at DELI RESTAURANT, please fill out the form below with your details. We look forward to serving you!</p>
-   
-    <form action="/submit-reservation" method="post">
-        <label class="form-label" for="name">Name:</label>
-        <input class="form-control" type="text" id="name" name="name" required><br><br>
-        
-        <label class="form-label" for="email">Email:</label>
-        <input class="form-control" type="email" id="email" name="email" required><br><br>
-        
-        <label class="form-label" for="phone">Phone Number:</label>
-        <input class="form-control" type="tel" id="phone" name="phone" required><br><br>
-        
-        <label class="form-label" for="date">Date:</label>
-        <input class="form-control" type="date" id="date" name="date" required><br><br>
-        
-        <label class="form-label" for="time">Time:</label>
-        <input class="form-control" type="time" id="time" name="time" required><br><br>
-        
-        <label class="form-label" for="guests">Number of Guests:</label>
-        <input class="form-control" type="number" id="guests" name="guests" min="1" max="20" required><br><br>
-        
-        <button type="submit" class="btn btn-primary">Reserve Now</button>
-    </form>
-    <button onclick="window.location.href='./menu.html'" class="btn btn-secondary">Back to Menu</button>
-     </div>
+            <p class="text-center fs-6">To reserve a table at DELI RESTAURANT, please fill out the form below
+                 with your details. We look forward to serving you!</p>
+                 </div> </section>  
+        <div class="container d-flex justify-content-center align-items-center mb-3 mt-5">
+            <form class="col-12 col-md-8 col-lg-6 border p-4 rounded shadow bg-light" action="#" method="post">
+                <label class="form-label" for="name">Name:</label>
+                <input class="form-control" type="text" id="name" name="name" required>
+                
+                <label class="form-label" for="email">Email:</label>
+                <input class="form-control" type="email" id="email" name="email" required>
+                
+                <label class="form-label" for="phone">Phone Number:</label>
+                <input class="form-control" type="tel" id="phone" name="phone" required>
+                
+                <label class="form-label" for="date">Date:</label>
+                <input class="form-control" type="date" id="date" name="date" required>
+                
+                <label class="form-label" for="time">Time:</label>
+                <input class="form-control" type="time" id="time" name="time" required>
+                
+                <label class="form-label" for="guests">Number of Guests:</label>
+                <input class="form-control" type="number" id="guests" name="guests" min="1" max="20" required>
+                
+                <button type="submit" class="btn btn-primary">Reserve Now</button>
+            </form>
+        </div>  
+        <div class="text-center mb-5">
+        <button onclick="window.location.href='./menu.html'" class=" mt-3 btn btn-secondary">Back to Menu</button>
+    </div> 
+    <footer class="text-center mt-4 w-100 bg-light py-3">
+    <p class="text-center">&copy; 2024 DELI RESTAURANT. All rights reserved.</p> 
+</footer>
 </body>
 </html>
